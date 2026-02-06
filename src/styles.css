@@ -1,0 +1,88 @@
+:root{
+  color-scheme: light dark;
+}
+
+html,body{height:100%;}
+body{
+  margin:0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background:#0b0f19;
+  color:#e7eaf0;
+}
+
+a{color:inherit;}
+
+.container{
+  max-width:1100px;
+  margin:0 auto;
+  padding:24px;
+}
+
+.card{
+  background:#121a2b;
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:14px;
+}
+
+.row{display:flex; gap:12px; align-items:center; flex-wrap:wrap;}
+
+.btn{
+  border:1px solid rgba(255,255,255,0.16);
+  background:#19243b;
+  color:#e7eaf0;
+  padding:10px 12px;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.btn.primary{background:#2b5cff; border-color:#2b5cff;}
+
+.btn.danger{background:#3b1f2a; border-color:#8a2b4a;}
+
+.input, .textarea, .select{
+  width:100%;
+  border:1px solid rgba(255,255,255,0.12);
+  background:#0f1626;
+  color:#e7eaf0;
+  padding:10px 12px;
+  border-radius:10px;
+  box-sizing:border-box;
+}
+
+.textarea{min-height:120px; resize:vertical;}
+
+.grid{
+  display:grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap:16px;
+}
+
+@media (max-width: 900px){
+  .grid{grid-template-columns: 1fr;}
+}
+
+.table{width:100%; border-collapse:collapse;}
+.table th,.table td{padding:10px 12px; border-bottom:1px solid rgba(255,255,255,0.08); vertical-align:top;}
+.table th{font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:rgba(231,234,240,0.7);}
+
+.badge{
+  display:inline-block;
+  padding:2px 8px;
+  border-radius:999px;
+  border:1px solid rgba(255,255,255,0.14);
+  font-size:12px;
+  margin-right:6px;
+  margin-top:6px;
+  color:rgba(231,234,240,0.9);
+}
+
+.muted{color:rgba(231,234,240,0.7);}
+
+.kbd{
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: rgba(0,0,0,0.25);
+}
